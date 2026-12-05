@@ -1,0 +1,33 @@
+
+# Build directories
+build/
+obj_dir/
+out/
+*.o
+*.a
+*.so
+*.dll
+*.exe
+
+# Simulation output
+*.vcd
+*.fst
+*.lxt
+*.log
+*.trace
+
+# ROM files - do not upload commercial ROMs
+*.gb
+*.gbc
+*.gba
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Temporary files
+*.tmp
+*.bak
+
